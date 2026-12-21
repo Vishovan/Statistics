@@ -1,0 +1,14 @@
+.DS_Store
+.venv/
+**/.venv/
+__pycache__/
+*.pyc
+.idea/
+.env
+.env.*
+Books/
+Лекции/
+*.aux
+*.log
+*.out
+*.toc
